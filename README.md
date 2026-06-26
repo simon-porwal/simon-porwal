@@ -2,10 +2,6 @@
 
 <h3 align="center">Computer Science Engineering Student | AI Researcher | Computer Vision Enthusiast</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-</p>
-
 ---
 
 ## 🚀 About Me
