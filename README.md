@@ -148,16 +148,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-![Simon's GitHub Stats](https://github-readme-stats.vercel.app/api?username=simon-porwal\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=simon-porwal\&layout=compact\&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=simon-porwal\&theme=tokyonight)
-
----
-
 ## 🤝 Connect With Me
 
 📧 Email: **[simonporwal05@gmail.com](mailto:simonporwal05@gmail.com)**
