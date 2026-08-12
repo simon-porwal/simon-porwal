@@ -26,27 +26,33 @@
 
 ## 🔬 Research Publication
 
-### EfficientNetV2-Based Classification Approach for Plant Leaf Disease Detection 
+### EfficientNetV2-Based Classification Approach for Plant Leaf Disease Detection
 
-📍 **IEEE CONIT 2026**
+**📍 Conference:** IEEE CONIT 2026
+**📚 Publication:** IEEE Xplore
 
-**Authors:**
+**Authors**
 
 * Shreeya Sungar
 * Simon Porwal
 * Kuldeep Sambrekar
 * Soumya Benakatti
 
-**Research Highlights:**
+### 🧪 Research Highlights
 
-* Developed a deep learning-based plant disease classification framework.
-* Implemented transfer learning using EfficientNetV2 architecture.
-* Achieved high classification accuracy across multiple disease categories.
-* Built an AI-driven solution for early crop disease diagnosis and smart agriculture.
+* Developed a deep learning-based framework for automated plant leaf disease classification.
+* Utilized **transfer learning with EfficientNetV2** for efficient and accurate disease recognition.
+* Achieved high classification performance across multiple plant disease categories.
+* Proposed an AI-driven approach for **early crop disease detection** and smart agriculture applications.
 
-📄 Accepted for Presentation at IEEE CONIT 2026
+### 📄 Publication Status
 
-📚 IEEE Xplore & Scopus Publication Process Ongoing
+**Accepted for Presentation at IEEE CONIT 2026**
+
+🔗 **IEEE CONIT 2026 Proceedings:**
+https://ieeexplore.ieee.org/xpl/conhome/11620601/proceeding
+
+📚 **IEEE Xplore & Scopus indexing/publication process:** Ongoing
 
 ---
 
