@@ -52,8 +52,6 @@
 🔗 **IEEE CONIT 2026 Proceedings:**
 https://ieeexplore.ieee.org/xpl/conhome/11620601/proceeding
 
-📚 **IEEE Xplore & Scopus indexing/publication process:** Ongoing
-
 ---
 
 ## 💻 Tech Stack
